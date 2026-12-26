@@ -33,8 +33,6 @@ I build self-hosted tools for releases, deployments and everyday operations: sma
 
 - [binary-systemctl](https://github.com/namig7/binary-systemctl): run any binary as a systemd service, with logging
 - [bash-snippets](https://github.com/namig7/bash-snippets): small Bash scripts to reuse in bigger ones
-- [ansible-task](https://github.com/namig7/ansible-task): an Ansible playbook for a Python web app with nginx and PostgreSQL
-- [sonarqube-docker-compose](https://github.com/namig7/sonarqube-docker-compose): SonarQube in Docker Compose
 
 ## What I use
 
