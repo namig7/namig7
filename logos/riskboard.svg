@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="RiskBoard logo">
+  <defs>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+  </defs>
+  <rect width="128" height="128" rx="20" fill="#0D0F0E"/>
+  <g fill="none" stroke="#00FF87" stroke-width="5">
+    <rect x="29" y="29" width="70" height="70" opacity=".45" filter="url(#glow)"/>
+    <rect x="29" y="29" width="70" height="70"/>
+  </g>
+  <g fill="#00FF87">
+    <rect x="52.5" y="52.5" width="23" height="23" opacity=".6" filter="url(#glow)"/>
+    <rect x="52.5" y="52.5" width="23" height="23"/>
+  </g>
+</svg>
